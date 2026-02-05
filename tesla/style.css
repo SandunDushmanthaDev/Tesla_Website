@@ -1,0 +1,146 @@
+.d1{
+    width: 100vw;
+    height: 11vh;
+    background-image: radial-gradient(54.97% 272.54% at 27.36% -134.72%, rgba(108,148,255,.92)0, rgba(0,0,0,.92)100%);
+
+    color: white;
+    font-family: Gotham SSm;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.body{
+    margin: 0;
+}
+.d3{
+    font-size: 25px;
+    font-weight: 500;
+    margin-left: -16px;
+}
+.d4{
+    font-size: 20px;
+}
+.a1{
+    color: white;
+    font-size: 23px;
+    text-underline-offset: 4px;
+}
+.d2{
+    width: 100vw;
+    height: 89vh;
+    background-color: transparent;
+    position: fixed;
+}
+
+.video{
+    width: 100vw;
+    height: 89vh;
+    object-fit: cover;
+    position: fixed;
+}
+.img1{
+    width: 180px;
+    margin-left: 72px;
+    margin-top: 33px;
+    cursor: pointer;
+}
+.list1{
+    list-style: none; 
+    margin-left: 350px;
+    margin-top: -37px;
+
+}
+.li1{
+    display: inline;
+    color: white;
+    font-size: 17px;
+    font-family: "Gotham SSm";
+    font-weight: 500;
+    margin-left: 100px;
+    cursor: pointer;
+}
+.li2{
+    width:35px; 
+    margin-left: 1630px; 
+    cursor: pointer;  
+    
+}
+.list2{
+    list-style: none;
+    margin-left: 1165px;
+    margin-top: -37px;
+    display: flex;
+}
+.d5{
+    color: white;
+    font-size: 65px;
+    font-family: "Gotham SSm";
+    font-weight: 500;
+
+    display: flex;
+    justify-content: center;
+    margin-top: -100px;
+    margin-left: -18px;
+}
+.d6{
+    color: white;
+    font-size: 28px;
+    font-family: "Gotham SSm";
+
+    display: flex;
+    justify-content: center;
+    margin-top: 5px;
+    margin-left: -18px;
+}
+.btn1{
+    width: 430px;
+    height: 60px;
+    background-color: rgba(34, 34, 34, 0.92);
+    opacity: 0.8;  
+    color: white;
+    font-size: 23px;
+    font-family: "Gotham SSm";
+    font-weight: 500;
+
+    border-style: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.btn2{
+    width: 400px;
+    height: 60px;
+    background-color: rgb(252, 252, 252);
+    opacity: 0.8; cursor: pointer;
+
+    color: black;
+    font-size: 21px;
+    font-family: "Gotham SSm";
+    font-weight: 500;
+
+    border-style: none;
+    border-radius: 5px;
+    background-color: rgb(230, 230, 230);
+    opacity: 0.8;
+}
+.d7{
+    display: flex;
+    justify-content: center;
+    margin-top:383px;
+    margin-left: -18px;
+}
+.d8{
+    color: white;
+    font-size: 17px;
+    font-family: "Gotham SSm";
+    font-weight: 500;
+
+    display: flex;
+    justify-content: center;
+    margin-top: 49px;
+    margin-left: -18px;
+}
+.a2{
+    color: white;
+    font-size: 19px;
+}
